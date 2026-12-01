@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generator": "sha256:66c7d445a1b21075e8cca43b0569af0916363eaf4f2a0428a3ed59aeb683fc19",
-  "generatedAt": "2026-11-27T14:17:20.078Z",
+  "generatedAt": "2026-12-01T08:10:39.572Z",
   "sources": {
     "Global/Console/Console.yml": {
       "hash": "sha256:103e92335f50be09c6edfb21e914b3e08873f7520d20c768d9026d0bb619e97d",
@@ -168,7 +168,7 @@
       ]
     },
     "Titanium/Android/Android.yml": {
-      "hash": "sha256:6332fcd7f09550a68e3a1490fbc3ea1fe8a49cdf34df88608fcec2888597fdd6",
+      "hash": "sha256:20af3fded26175e951c87fa984ea6916b03b4ae69723dbb0d32f51d01ac4c86d",
       "types": [
         "Titanium.Android",
         "ServiceIntentOptions",
@@ -787,7 +787,7 @@
       ]
     },
     "Titanium/UI/Android/Android.yml": {
-      "hash": "sha256:f93bd5444fdbc641052a5d7cab019fee78cbe4ac9953b5dd08fe4b4d1681e9d8",
+      "hash": "sha256:98d42ed40e51cb8efebc709c8943f82b9fb608a81bb8ee8567ba17b241982fbd",
       "types": [
         "Titanium.UI.Android"
       ]
@@ -1110,7 +1110,7 @@
       ]
     },
     "Titanium/UI/TabGroup.yml": {
-      "hash": "sha256:ac0cc4a8db74c6092016d04afbc015eba5d59e28864751271fae43a8d68600c5",
+      "hash": "sha256:36abf4b1058ac0d6fc4957efd12309c95c9f39ccbd0bc09bcdc210c2eec01d61",
       "types": [
         "Titanium.UI.TabGroup",
         "disableTabOptions"
@@ -1205,7 +1205,7 @@
       ]
     },
     "Titanium/UI/Window.yml": {
-      "hash": "sha256:370c344833c421b4a1187e2c60ea9542f784c68fb2a81e139c05a44c047366b6",
+      "hash": "sha256:5976e0a4e9f4a84b2fb01481088bae931a6e08475ed3242e18824cc2ff7cef10",
       "types": [
         "Titanium.UI.Window",
         "openWindowParams",
@@ -1761,7 +1761,7 @@
     "Titanium.Android": {
       "source": "Titanium/Android/Android.yml",
       "extends": "Titanium.Module",
-      "outputHash": "sha256:36cbb1ed73ac72ddacc7ebdb2c8a97bbd59c28950f0dc8e57a351d6001b98e64"
+      "outputHash": "sha256:1d375653b130f5af2b1c99d2f68bb9ba1aa86dbbd5f82672732262a396703d7c"
     },
     "RequestPermissionAccessResult": {
       "source": "Titanium/Android/Android.yml",
@@ -2304,7 +2304,7 @@
     "Titanium.UI.Android": {
       "source": "Titanium/UI/Android/Android.yml",
       "extends": "Titanium.Module",
-      "outputHash": "sha256:ab8ef744341a341680fbce69b8a0a6c2452adfc648d74eb0f58f846428341f40"
+      "outputHash": "sha256:82fa30240ea77695c3fec3b3efb28f031ad00ba0a8e18b858b63e8958145f718"
     },
     "Titanium.UI.Android.CardView": {
       "source": "Titanium/UI/Android/CardView.yml",
@@ -2587,7 +2587,7 @@
     "Titanium.UI.TabGroup": {
       "source": "Titanium/UI/TabGroup.yml",
       "extends": "Titanium.UI.Window",
-      "outputHash": "sha256:b43e90c0cb9de596f9513160b627ecbe10a39b5994726609f24cf05d92942f90"
+      "outputHash": "sha256:cdde1ab353bfd54f097c78563e7df5b2e2baa3097e2f16a1850d70968b9312fd"
     },
     "Titanium.UI.TabbedBar": {
       "source": "Titanium/UI/TabbedBar.yml",
@@ -2655,7 +2655,7 @@
     "Titanium.UI.Window": {
       "source": "Titanium/UI/Window.yml",
       "extends": "Titanium.UI.View",
-      "outputHash": "sha256:0f9e01c2f5c15db2974840f48cfdbe56481493febecab4f8814f2dfc7523b9e5"
+      "outputHash": "sha256:246e37c4f1f7c0cf92cf399eb22fe0ed31661fa3a2adf2d8b0877d1b2d869266"
     },
     "openWindowParams": {
       "source": "Titanium/UI/Window.yml",
